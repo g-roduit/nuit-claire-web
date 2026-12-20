@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité — Nuit claire · Privacy Policy — Clear Night</title>
-  <meta name="description" content="Politique de confidentialité de l'application iOS Nuit claire (Clear Night) : aucune collecte de données personnelles, 100 % hors ligne.">
+  <meta name="description" content="Politique de confidentialité de l'application iOS Nuit claire (Clear Night) : aucune collecte de données personnelles, stockage local prioritaire, sauvegarde iCloud privée, Game Center et Connexion avec Apple en option.">
   <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="apple-touch-icon" href="../assets/app-icon.png">
   <link rel="stylesheet" href="../assets/style.css">
@@ -55,21 +55,62 @@
       <h2>1. Aucune collecte de données personnelles</h2>
       <p>Nuit claire ne collecte, ne vend, ne loue et ne partage aucune donnée personnelle.</p>
       <ul>
-        <li>Aucun compte utilisateur n'est requis.</li>
-        <li>Aucun serveur propre n'est utilisé par l'application.</li>
+        <li>Aucun compte utilisateur n'est obligatoire pour jouer.</li>
+        <li>Aucun serveur propre n'est exploité par le développeur.</li>
         <li>Aucun outil d'analyse tiers (analytics), aucune régie publicitaire et aucun traceur ne sont intégrés dans l'application.</li>
         <li>Aucune donnée de suivi publicitaire (<code>NSPrivacyTracking = false</code>) n'est utilisée.</li>
       </ul>
 
-      <h2>2. Stockage strictement local</h2>
-      <p>Toutes les données liées à votre utilisation restent enregistrées uniquement sur votre appareil :</p>
+      <h2>2. Stockage local prioritaire et sauvegarde iCloud privée (optionnelle)</h2>
+      <p>Toutes les données de jeu sont enregistrées en priorité sur votre appareil :</p>
       <ul>
         <li><strong>Parties, progression et statistiques</strong> : fichiers locaux enregistrés dans le dossier privé de l'application (<code>Application Support</code>).</li>
-        <li><strong>Préférences</strong> : réglages d'interface (retour haptique, flux résiduel, rappel quotidien, état du tutoriel et cache hors ligne du déverrouillage) enregistrés dans les préférences locales de l'application (<code>UserDefaults</code>).</li>
+        <li><strong>Préférences</strong> : réglages d'interface (retour haptique, flux résiduel, indices d'annotation, rappel quotidien, état du tutoriel et cache hors ligne du déverrouillage) enregistrés localement dans <code>UserDefaults</code>.</li>
       </ul>
-      <p>Si vous supprimez l'application de votre iPhone, l'ensemble de ces données locales est supprimé par iOS.</p>
+      <p>
+        Si vous êtes connecté à iCloud sur votre appareil, Nuit claire sauvegarde et synchronise
+        automatiquement votre progression (ciels terminés, campagne et tutoriel) dans
+        <strong>votre espace iCloud privé</strong> (Apple CloudKit, conteneur
+        <code>iCloud.ch.rqg.nuitclaire</code>) afin de la retrouver sur vos autres appareils Apple.
+      </p>
+      <ul>
+        <li>Ces données appartiennent exclusivement à votre compte iCloud privé : le développeur n'y a jamais accès et ne peut ni les lire ni les consulter.</li>
+        <li>L'application reste 100 % jouable hors ligne ou lorsque iCloud est désactivé.</li>
+      </ul>
 
-      <h2>3. Achat intégré (Apple StoreKit)</h2>
+      <h2>3. Game Center (optionnel)</h2>
+      <p>
+        Si vous êtes connecté à <strong>Game Center</strong> dans les réglages d'iOS, Nuit claire
+        peut synchroniser vos succès et classements via le service <strong>GameKit</strong> d'Apple.
+      </p>
+      <ul>
+        <li>L'authentification s'effectue silencieusement sans bloquer le jeu.</li>
+        <li>L'identifiant technique Game Center (<code>teamPlayerID</code>) est enregistré uniquement dans le <strong>trousseau sécurisé (Keychain)</strong> de votre appareil pour associer localement votre profil ; il n'est jamais envoyé à un serveur tiers.</li>
+        <li>
+          Le traitement des données Game Center est régi par la
+          <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">politique de confidentialité d'Apple</a>.
+        </li>
+      </ul>
+
+      <h2>4. Connexion avec Apple (optionnelle)</h2>
+      <p>
+        Depuis <em>Observatoire → Compte et sauvegarde</em>, vous pouvez choisir d'associer un
+        compte via <strong>Connexion avec Apple</strong> (<em>Sign in with Apple</em>).
+      </p>
+      <ul>
+        <li>Cette liaison est <strong>100 % facultative</strong> et peut être dissociée à tout moment sans perdre votre progression.</li>
+        <li>L'application ne demande jamais votre adresse e-mail ; seul l'identifiant opaque fourni par Apple (et, si vous l'autorisez, votre nom d'affichage) est enregistré localement.</li>
+        <li>L'identifiant opaque est stocké exclusivement dans le <strong>trousseau sécurisé (Keychain)</strong> de votre appareil (<code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>) et n'est jamais transmis à un serveur tiers ni synchronisé dans iCloud.</li>
+      </ul>
+
+      <h2>5. Suppression de vos données</h2>
+      <p>Vous gardez un contrôle total sur vos données à tout moment :</p>
+      <ul>
+        <li><strong>Effacement intégré</strong> : depuis <em>Observatoire → Compte et sauvegarde → Effacer toutes mes données…</em>, une double confirmation vous permet de supprimer définitivement votre progression locale, votre sauvegarde iCloud privée, vos associations de comptes et les identifiants stockés dans le trousseau sécurisé de l'appareil.</li>
+        <li><strong>Désinstallation</strong> : la suppression de l'application sur iOS efface également l'ensemble des données locales stockées sur l'appareil.</li>
+      </ul>
+
+      <h2>6. Achat intégré (Apple StoreKit)</h2>
       <p>
         Nuit claire propose un achat unique facultatif (<strong>« Nuit claire complète »</strong>,
         produit non consommable <code>ch.rqg.nuitclaire.complet</code>) ainsi qu'une option
@@ -85,7 +126,7 @@
         <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">politique de confidentialité d'Apple</a>.
       </p>
 
-      <h2>4. Rappel quotidien local</h2>
+      <h2>7. Rappel quotidien local</h2>
       <p>
         Si vous activez le rappel quotidien dans les réglages, Nuit claire programme une notification
         locale via <strong>UserNotifications</strong> directement sur votre iPhone.
@@ -95,14 +136,14 @@
         <li>Vous pouvez désactiver ce rappel à tout moment dans l'application ou dans les Réglages iOS.</li>
       </ul>
 
-      <h2>5. Partage manuel des résultats</h2>
+      <h2>8. Partage manuel des résultats</h2>
       <p>
         Lorsque vous appuyez sur <strong>Partager</strong> en fin de partie, l'application génère un
         court texte sans spoiler et ouvre la feuille de partage système d'iOS. Rien n'est envoyé
         automatiquement : vous choisissez librement si et où partager ce texte.
       </p>
 
-      <h2>6. Contact et assistance</h2>
+      <h2>9. Contact et assistance</h2>
       <p>
         Si vous choisissez de nous écrire par e-mail via le lien de contact de l'écran <em>À propos</em>,
         votre message est envoyé depuis votre propre application de messagerie à l'adresse
@@ -111,7 +152,7 @@
         votre demande d'assistance et ne sont jamais transmis à des tiers.
       </p>
 
-      <h2>7. Modifications</h2>
+      <h2>10. Modifications</h2>
       <p>
         Si le fonctionnement de l'application venait à évoluer (par exemple avec l'ajout futur d'une
         fonctionnalité nécessitant des données), cette politique serait mise à jour avant la sortie de
@@ -131,21 +172,62 @@
       <h2>1. No personal data collection</h2>
       <p>Clear Night does not collect, sell, rent, or share any personal data.</p>
       <ul>
-        <li>No user account is required.</li>
+        <li>No user account is required to play.</li>
         <li>The app does not communicate with any developer-operated server.</li>
         <li>No third-party analytics, advertising SDKs, or trackers are included in the app.</li>
         <li>No cross-app tracking (<code>NSPrivacyTracking = false</code>) is performed.</li>
       </ul>
 
-      <h2>2. Local-only storage</h2>
-      <p>All data generated while playing is stored strictly on your device:</p>
+      <h2>2. Local-first storage and optional private iCloud backup</h2>
+      <p>All gameplay data is saved locally on your device first:</p>
       <ul>
-        <li><strong>Games, progress, and statistics</strong>: saved locally inside the app's private container (<code>Application Support</code>).</li>
-        <li><strong>Preferences</strong>: interface settings (haptic feedback, residual flux display, daily reminder schedule, tutorial completion, and offline unlock cache) stored in the app's local <code>UserDefaults</code>.</li>
+        <li><strong>Games, progress, and statistics</strong>: stored locally inside the app's private container (<code>Application Support</code>).</li>
+        <li><strong>Preferences</strong>: interface settings (haptic feedback, residual flux display, annotation hints, daily reminder schedule, tutorial completion, and offline unlock cache) stored locally in <code>UserDefaults</code>.</li>
       </ul>
-      <p>Deleting the app from your iPhone removes all of this local data via iOS.</p>
+      <p>
+        If you are signed in to iCloud on your device, Clear Night automatically backs up and merges
+        your progress (completed skies, campaign progress, and tutorial state) in
+        <strong>your private iCloud database</strong> (Apple CloudKit, container
+        <code>iCloud.ch.rqg.nuitclaire</code>) so your progress stays in sync across your Apple devices.
+      </p>
+      <ul>
+        <li>This data lives exclusively in your personal private iCloud space: the developer has zero access to it and cannot read or view it.</li>
+        <li>The app remains 100% playable offline or when iCloud is disabled.</li>
+      </ul>
 
-      <h2>3. In-app purchase (Apple StoreKit)</h2>
+      <h2>3. Game Center (optional)</h2>
+      <p>
+        If you are signed in to <strong>Game Center</strong> in iOS Settings, Clear Night can sync
+        achievements and leaderboards through Apple's <strong>GameKit</strong> service.
+      </p>
+      <ul>
+        <li>Authentication runs silently without ever interrupting gameplay.</li>
+        <li>Your opaque Game Center identifier (<code>teamPlayerID</code>) is stored solely in your device's <strong>secure Keychain</strong> to associate your local profile; it is never sent to any third-party server.</li>
+        <li>
+          Game Center data processing is governed by
+          <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple's Privacy Policy</a>.
+        </li>
+      </ul>
+
+      <h2>4. Sign in with Apple (optional)</h2>
+      <p>
+        From <em>Observatory → Account &amp; Backup</em>, you may optionally link an account using
+        <strong>Sign in with Apple</strong>.
+      </p>
+      <ul>
+        <li>Linking is <strong>100% optional</strong> and can be unlinked at any time without affecting your progress.</li>
+        <li>The app never requests your email address; only Apple's opaque user identifier (and, if you choose to share it, your display name) is stored locally.</li>
+        <li>The opaque user identifier is stored exclusively in your device's <strong>secure Keychain</strong> (<code>kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly</code>) and is never transmitted to any third-party server or synced to iCloud.</li>
+      </ul>
+
+      <h2>5. Deleting your data</h2>
+      <p>You remain in full control of your data at all times:</p>
+      <ul>
+        <li><strong>In-app erasure</strong>: in <em>Observatory → Account &amp; Backup → Erase all my data…</em>, a two-step confirmation permanently deletes your local progress, your private iCloud backup, your linked account associations, and all identifiers stored in the device Keychain.</li>
+        <li><strong>Uninstalling</strong>: deleting the app from iOS also removes all local data stored on the device.</li>
+      </ul>
+
+      <h2>6. In-app purchase (Apple StoreKit)</h2>
       <p>
         Clear Night offers an optional one-time purchase (<strong>"Clear Night Complete"</strong>,
         non-consumable product <code>ch.rqg.nuitclaire.complet</code>) along with a
@@ -161,7 +243,7 @@
         <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple's Privacy Policy</a>.
       </p>
 
-      <h2>4. Local daily reminder</h2>
+      <h2>7. Local daily reminder</h2>
       <p>
         If you choose to enable the optional daily reminder in Settings, Clear Night schedules a
         local notification on your iPhone using <strong>UserNotifications</strong>.
@@ -171,14 +253,14 @@
         <li>You can disable the reminder at any time inside the app or in iOS Settings.</li>
       </ul>
 
-      <h2>5. Manual result sharing</h2>
+      <h2>8. Manual result sharing</h2>
       <p>
         When you tap <strong>Share</strong> after completing a daily sky, the app creates a short
         spoiler-free text summary and presents the native iOS share sheet. Nothing is sent
         automatically; you stay in complete control of whether and where to share it.
       </p>
 
-      <h2>6. Support and contact</h2>
+      <h2>9. Support and contact</h2>
       <p>
         If you choose to contact us via the email link on the <em>About</em> screen, your message is
         sent from your own mail app to
@@ -187,7 +269,7 @@
         are never shared with third parties.
       </p>
 
-      <h2>7. Changes to this policy</h2>
+      <h2>10. Changes to this policy</h2>
       <p>
         If the app's behavior changes in a future version in a way that affects privacy, this policy
         will be updated prior to release.
